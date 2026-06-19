@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday Hemuuu ❤️</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Stars Background -->
+<div class="stars"></div>
+
+<!-- Music -->
+<audio id="bgMusic" autoplay loop>
+    <source src="music/song.mp3" type="audio/mpeg">
+</audio>
+
+<!-- Music Button -->
+<button id="musicBtn">🎵</button>
+
+<!-- Loading Screen -->
+<div id="loading">
+
+    <div class="loader-heart">❤️</div>
+
+    <h2>Loading Your Surprise...</h2>
+
+</div>
+
+<!-- Hero Section -->
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <h1>Happy Birthday</h1>
+
+        <h1 class="pink">Hemuuu ❤️</h1>
+
+        <p>20 June 2004</p>
+
+        <a href="#letter" class="btn">
+            Love Letter 💌
+        </a>
+
+    </div>
+
+</section>
+
+<!-- Love Letter -->
+
+<section id="letter" class="letter">
+
+    <div class="letter-box">
+
+        <h2>Dear Hemuuu ❤️</h2>
+
+        <p id="typewriter">
+            There are moments in life when we meet someone who slowly becomes a part of our world without us even realizing it, and for me, that person is you. Over time, you have become someone whose presence brings comfort, whose words bring warmth, and whose existence makes ordinary days feel a little brighter. You may not always know the impact you have on the people around you, but I hope you know that you have brought so much meaning into my life. On your birthday, I don't just celebrate the day you were born; I celebrate the person you are, the kindness you carry, the strength you show, and the countless little things that make you uniquely you. My wish for you is simple—that life treats you gently, that your dreams find their way to reality, and that your smile never fades. No matter where life takes us, this day will always remind me how grateful I am that our paths crossed. Today is your day, so enjoy every moment of it, because someone, somewhere, is smiling just thinking about you. ❤️
+        </p>
+        <div id="nextBtnContainer" style="display:none;">
+    <a href="#memories" class="next-btn">
+        For Our Best Memories ❤️ ➜
+    </a>
+</div>
+
+
+    </div>
+
+</section>
+
+<!-- Memories -->
+
+<section  id="memories" class="polaroid-section">
+
+    <h2>❤️ Our Beautiful Memories ❤️</h2>
+
+    <div class="polaroid-wall">
+
+        <div class="polaroid rotate-left">
+            <img src="images/photo1.jpg" alt="">
+            <p>The day that changed everything ❤️</p>
+        </div>
+
+        <div class="polaroid rotate-right">
+            <img src="images/photo2.jpg" alt="">
+            <p>My favorite smile 🌙</p>
+        </div>
+
+        <div class="polaroid rotate-left">
+            <img src="images/photo3.jpg" alt="">
+            <p>One memory, endless happiness ✨</p>
+        </div>
+
+        <div class="polaroid rotate-right">
+            <img src="images/photo4.jpg" alt="">
+            <p>Forever my comfort person 💕</p>
+        </div>
+
+        <div class="polaroid rotate-left">
+            <img src="images/photo5.jpg" alt="">
+            <p>My favorite human ❤️</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Gift Section -->
+
+<section class="gift-section">
+
+<h2>🎁 A Special Gift For You 🎁</h2>
+
+<div class="gift-box" onclick="openGift()">
+🎁
+</div>
+
+<div id="giftReveal">
+    <span class="closeBtn" onclick="closeGift()">&times;</span>
+
+<img src="images/hemanth-special.jpg"
+class="gift-photo">
+
+<h3>Once Again Happiest Birthday Hubby❤️</h3>
+
+<p>
+No matter how many birthdays come and go,
+you will always be my favorite person.
+
+Thank you for every smile,
+every memory,
+and every moment.
+
+Happy Birthday My Love ❤️
+
+<br><br>
+
+Love,
+<br>
+Navya ❤️
+</p>
+
+</div>
+
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.2/dist/confetti.browser.min.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
